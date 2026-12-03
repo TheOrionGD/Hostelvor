@@ -24,7 +24,7 @@
 ## The Developers Story
 
 ### Project Inspiration
-Hostel life is a vital phase of a student's academic journey. However, managing the operations of a hostel—tracking attendance, securing outpasses, handling user registries, and addressing birthday events—often relies on fragmented, paper-based workflows. The core inspiration behind **HostelSphere** was to eliminate logbooks and register sheets, replacing them with a secure and responsive system that bridges the gap between administrators (Wardens) and residents (Hostellers). By digitizing these manual workflows, we reduce logistical friction and administrative overhead.
+Hostel life is a vital phase of a student's academic journey. However, managing the operations of a hostel—tracking attendance, securing outpasses, handling user registries, and addressing birthday events—often relies on fragmented, paper-based workflows. The core inspiration behind **Hostelvor** was to eliminate logbooks and register sheets, replacing them with a secure and responsive system that bridges the gap between administrators (Wardens) and residents (Hostellers). By digitizing these manual workflows, we reduce logistical friction and administrative overhead.
 
 ### Meet the Team
 This system was built, proposed and presented as an academic semester project submission in the year 2025:
@@ -43,7 +43,7 @@ Our software follows a modular design pattern:
 
 ```
 +-------------------------------------------------------------+
-|                     HostelSphere Design                     |
+|                     Hostelvor Design                     |
 |                                                             |
 |   +-------------------+              +------------------+   |
 |   |   Hosteller View  |              |   Warden View    |   |
@@ -110,10 +110,10 @@ In future releases, we plan to implement:
 *   **Mobile Dashboards**: Creating native Android/iOS viewports linked to the central SQL cluster.
 
 ### Behind the Name
-The name **HostelSphere** reflects our vision of a complete, all-in-one ecosystem that manages every aspect of hostel logistics.
+The name **Hostelvor** reflects our vision of a complete, all-in-one ecosystem that manages every aspect of hostel logistics.
 
 ### Message from the Developers
-> *"HostelSphere represents our commitment to designing systems that simplify daily administration. We hope this database schema and codebase serves as a solid foundation for your campus administration needs."*
+> *"Hostelvor represents our commitment to designing systems that simplify daily administration. We hope this database schema and codebase serves as a solid foundation for your campus administration needs."*
 
 ---
 
@@ -137,7 +137,7 @@ The name **HostelSphere** reflects our vision of a complete, all-in-one ecosyste
 
 ## System Architecture
 
-HostelSphere operates on a local client-server topology. The desktop application directly connects to a MySQL database using standard network sockets.
+Hostelvor operates on a local client-server topology. The desktop application directly connects to a MySQL database using standard network sockets.
 
 ### System Topology
 ```mermaid
@@ -218,10 +218,10 @@ sequenceDiagram
 
 ## Core Capabilities & Features
 
-HostelSphere provides administrative control for wardens and utility management for hostellers.
+Hostelvor provides administrative control for wardens and utility management for hostellers.
 
 ```
-HostelSphere Feature Overview
+Hostelvor Feature Overview
 ├─ 🔐 Role-Based Access Control (Authentication separation)
 ├─ 📅 Attendance Audits (Log history tables)
 ├─ 📤 Outpass Workflows (Dynamic submissions, live decision controls)
@@ -234,7 +234,7 @@ HostelSphere Feature Overview
 
 ## Database Design & Schema
 
-The system uses a structured relational model to manage database updates. The schema is defined in [gd_hms.sql.txt](file:///e:/GitHub-Repos/HostelSphere-Management/gd_hms.sql.txt).
+The system uses a structured relational model to manage database updates. The schema is defined in [gd_hms.sql.txt](file:///e:/GitHub-Repos/Hostelvor/gd_hms.sql.txt).
 
 ### Database Schema Entity Relationships
 Below is a relational representation of the tables showing how database integrity is maintained.
@@ -374,7 +374,7 @@ CREATE TABLE outpass_requests (
 The structure of the codebase is outlined below:
 
 ```
-📦 HostelSphere-Management/
+📦 Hostelvor/
 ├── homepage.py              # Main application landing page (Tkinter UI)
 ├── login.py                 # Core authentication portal (handles roles)
 ├── register.py              # Extended user registration workflow

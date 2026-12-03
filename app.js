@@ -6,7 +6,7 @@ const state = {
     username: "johndoe",
     firstName: "John",
     lastName: "Doe",
-    email: "johndoe@hostelsphere.edu",
+    email: "johndoe@hostelvor.edu",
     phoneNumber: "+91 98765 43210",
     yearOfStudy: "3",
     department: "Computer Science",
@@ -16,12 +16,12 @@ const state = {
   },
   
   hostellersList: [
-    { id: 101, firstName: "John", lastName: "Doe", email: "johndoe@hostelsphere.edu", phone: "+91 98765 43210", year: "3", dept: "Computer Science", hostel: "Hostel A", room: "302", dob: "2004-06-06" },
-    { id: 102, firstName: "Alice", lastName: "Smith", email: "alice.smith@hostelsphere.edu", phone: "+91 87654 32109", year: "2", dept: "Electrical", hostel: "Hostel B", room: "108", dob: "2005-04-12" },
-    { id: 103, firstName: "Bob", lastName: "Johnson", email: "bob.j@hostelsphere.edu", phone: "+91 76543 21098", year: "4", dept: "Mechanical", hostel: "Hostel A", room: "415", dob: "2003-11-22" },
-    { id: 104, firstName: "Charlie", lastName: "Brown", email: "charlie.b@hostelsphere.edu", phone: "+91 65432 10987", year: "1", dept: "Computer Science", hostel: "Hostel C", room: "204", dob: "2006-06-06" }, // Birthday today!
-    { id: 105, firstName: "Diana", lastName: "Prince", email: "diana.p@hostelsphere.edu", phone: "+91 54321 09876", year: "3", dept: "Computer Science", hostel: "Hostel B", room: "312", dob: "2004-08-30" },
-    { id: 106, firstName: "Emma", lastName: "Watson", email: "emma.w@hostelsphere.edu", phone: "+91 43210 98765", year: "2", dept: "Electrical", hostel: "Hostel C", room: "115", dob: "2005-12-05" }
+    { id: 101, firstName: "John", lastName: "Doe", email: "johndoe@hostelvor.edu", phone: "+91 98765 43210", year: "3", dept: "Computer Science", hostel: "Hostel A", room: "302", dob: "2004-06-06" },
+    { id: 102, firstName: "Alice", lastName: "Smith", email: "alice.smith@hostelvor.edu", phone: "+91 87654 32109", year: "2", dept: "Electrical", hostel: "Hostel B", room: "108", dob: "2005-04-12" },
+    { id: 103, firstName: "Bob", lastName: "Johnson", email: "bob.j@hostelvor.edu", phone: "+91 76543 21098", year: "4", dept: "Mechanical", hostel: "Hostel A", room: "415", dob: "2003-11-22" },
+    { id: 104, firstName: "Charlie", lastName: "Brown", email: "charlie.b@hostelvor.edu", phone: "+91 65432 10987", year: "1", dept: "Computer Science", hostel: "Hostel C", room: "204", dob: "2006-06-06" }, // Birthday today!
+    { id: 105, firstName: "Diana", lastName: "Prince", email: "diana.p@hostelvor.edu", phone: "+91 54321 09876", year: "3", dept: "Computer Science", hostel: "Hostel B", room: "312", dob: "2004-08-30" },
+    { id: 106, firstName: "Emma", lastName: "Watson", email: "emma.w@hostelvor.edu", phone: "+91 43210 98765", year: "2", dept: "Electrical", hostel: "Hostel C", room: "115", dob: "2005-12-05" }
   ],
   
   attendance: {

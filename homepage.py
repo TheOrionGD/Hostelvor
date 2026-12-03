@@ -9,7 +9,7 @@ def open_login():
 
 def show_homepage():
     root = tk.Tk()
-    root.title("🏠 HostelSphere Management System")
+    root.title("🏠 Hostelvor Management System")
     center_window(root, 750, 500)
     root.config(bg=THEME["bg"])
 
@@ -19,15 +19,15 @@ def show_homepage():
     navbar.pack_propagate(False)
 
     # Logo Text
-    logo_lbl = tk.Label(navbar, text="🏠 HostelSphere", bg="#ffffff")
+    logo_lbl = tk.Label(navbar, text="🏠 Hostelvor", bg="#ffffff")
     logo_lbl.pack(side="left", padx=20)
     apply_label_style(logo_lbl, font_size=14, bold=True, color=THEME["primary"])
 
     # Navbar Action Buttons
     nav_buttons = [
-        ("Copyright", lambda: messagebox.showinfo("Copyright", "© 2026 | HostelSphere (GD)")),
+        ("Copyright", lambda: messagebox.showinfo("Copyright", "© 2026 | Hostelvor (GD)")),
         ("Features", lambda: messagebox.showinfo("Features", "Attendance Logs, Outpass Management, Warden Dashboards, Birthday Reminders")),
-        ("Home", lambda: messagebox.showinfo("Home", "Welcome to the HostelSphere desktop manager home."))
+        ("Home", lambda: messagebox.showinfo("Home", "Welcome to the Hostelvor desktop manager home."))
     ]
 
     for text, cmd in nav_buttons:
@@ -42,7 +42,7 @@ def show_homepage():
     content_frame = tk.Frame(root, bg=THEME["bg"])
     content_frame.pack(expand=True, fill="both", padx=40, pady=30)
 
-    welcome_lbl = tk.Label(content_frame, text="Welcome to HostelSphere Management", bg=THEME["bg"])
+    welcome_lbl = tk.Label(content_frame, text="Welcome to Hostelvor Management", bg=THEME["bg"])
     welcome_lbl.pack(pady=10)
     apply_label_style(welcome_lbl, font_size=18, bold=True, color=THEME["text"])
 
